@@ -5,5 +5,5 @@ Welcome to the InicializacaoDoLokomatEZeroG wiki!
 # ZEROG
 > O ZeroG é um Sistema robótico de suporte ao peso corporal em uma pista aérea para praticar uma ampla gama de atividades sem o risco de cair. Atualmente, utilizado para reabilitação, com intuito força dos músculos, e a amplitude de movimento das articulações.
 
-# Objetivo
+# OBJETIVO
 > Este projeto tem o intuito de criar um sistema para automatizar o processo de inicialização do Lokomat e do ZeroG, deixando assim um sistema mais eficiente e mais fácil de ser utilizado. 
