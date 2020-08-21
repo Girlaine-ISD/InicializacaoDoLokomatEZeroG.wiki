@@ -1,4 +1,6 @@
 Welcome to the InicializacaoDoLokomatEZeroG wiki!
+# IMPORTÂNCIA DA REABILITAÇÃO
+> A lesão medular (LM) é decorrente de um trauma na medula ou de uma doença raquimedular que, dependendo do nível da lesão na medular , pode gerar uma condição incapacitante que altera a função motora, sensorial e autonômica nos indivíduos afetados, podendo ocorrer também complicações nas funções intestinais, urinárias. O programa de reabilitação engloba ainda atividades desportivas e recreativas, bem como o acompanhamento psicológico e social para uma abordagem global da lesão medular. A intervenção fisioterapêutica neurofuncional deve transcender a manutenção de amplitudes articulares e o fortalecimento muscular acima do nível da lesão. É fundamental que esta tenha como objetivo utilizar o potencial plástico demonstrado através da escala ASIA na zona de preservação parcial de cada paciente para otimizar função e promover sua independência.
 # LOKOMAT:
 > O Lokomat é um robô que é utilizado para terapia assistida que permite um treinamento eficaz e intensivo para aumentar a força dos músculos e a amplitude de movimento das articulações, com a finalidade de melhorar a caminhada.
 
